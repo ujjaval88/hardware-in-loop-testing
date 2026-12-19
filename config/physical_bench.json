@@ -1,0 +1,53 @@
+{
+  "inventory_verified": false,
+  "enabled_device_slots": [
+    1,
+    2,
+    4
+  ],
+  "quarantined_device_slots": [
+    3
+  ],
+  "http_scheme": "http",
+  "power_controller": {
+    "host_address": "192.0.2.20",
+    "controller_type": "programmable_pdu",
+    "http_scheme": "http",
+    "api_port": 8080,
+    "minimum_current_amps": 0.05,
+    "maximum_current_amps": 2.0
+  },
+  "serial_read_timeout_seconds": 2,
+  "devices": {
+    "1": {
+      "device_serial_number": "EXAMPLE-1",
+      "hardware_revision": "A",
+      "device_ip_address": "192.0.2.1",
+      "device_api_port": 8080,
+      "serial_console_port": "COM6",
+      "power_outlet": 1,
+      "usb_hub_port": 1,
+      "serial_baud_rate": 115200
+    },
+    "2": {
+      "device_serial_number": "EXAMPLE-2",
+      "hardware_revision": "B",
+      "device_ip_address": "192.0.2.2",
+      "device_api_port": 8080,
+      "serial_console_port": "COM7",
+      "power_outlet": 2,
+      "usb_hub_port": 2,
+      "serial_baud_rate": 115200
+    },
+    "4": {
+      "device_serial_number": "EXAMPLE-4",
+      "hardware_revision": "C",
+      "device_ip_address": "192.0.2.4",
+      "device_api_port": 8080,
+      "serial_console_port": "COM9",
+      "power_outlet": 4,
+      "usb_hub_port": 4,
+      "serial_baud_rate": 115200
+    }
+  }
+}

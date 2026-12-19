@@ -1,0 +1,57 @@
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+SIMLM ROM v1.2 (c) 2026 Rapsodo
+ROM: recovery strap asserted, entering USB download mode
+ROM: waiting for USB download on otg0 ...
+ROM: download started (262376 bytes)
+ROM: image 2.3.9 written to slots A and B, boot env reset
+ROM: download complete; release recovery strap and power-cycle to boot
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev C
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.704071] Booting Linux on physical CPU 0x0
+[    1.704228] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.085533] mmc0: new HS200 MMC card at address 0001
+[    4.085750] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    7.417850] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    7.418013] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[406]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[406]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[406]: calibration cal-C4-469 loaded
+simlm-app[406]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   15.003809] wlan0: associated with bench-ap, ip 10.20.0.104
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev C
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703884] Booting Linux on physical CPU 0x0
+[    1.704047] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    3.858880] mmc0: new HS200 MMC card at address 0001
+[    3.859045] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    6.875827] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    6.876182] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[291]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[291]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[291]: calibration cal-C4-469 loaded
+simlm-app[291]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   13.187694] wlan0: associated with bench-ap, ip 10.20.0.104
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 

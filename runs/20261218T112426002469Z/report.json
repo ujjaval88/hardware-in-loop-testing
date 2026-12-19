@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "backend": "simulator",
+  "source": "simulator",
+  "workflow": "regression",
+  "recorded_utc": "2026-12-18T11:52:50.514233+00:00",
+  "status": "failed",
+  "reason": "",
+  "counts": {
+    "passed": 24,
+    "failed": 9,
+    "invalid": 0,
+    "skipped": 0
+  },
+  "cases": [
+    {
+      "slot": 1,
+      "workflow": "control",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/control/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "early",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/early/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "prior",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/prior/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "layout",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/layout/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "mid",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/mid/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "partition",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-1/partition/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "post",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-1/post/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "late",
+      "status": "failed",
+      "reason": "Mismatch: banks",
+      "evidence": "slot-1/late/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "verify",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/verify/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "interrupt",
+      "point": "reboot",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/reboot/events.jsonl"
+    },
+    {
+      "slot": 1,
+      "workflow": "provision",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-1/provision/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "control",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/control/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "early",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/early/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "prior",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/prior/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "layout",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/layout/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "mid",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/mid/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "partition",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-2/partition/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "post",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-2/post/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "late",
+      "status": "failed",
+      "reason": "Mismatch: banks",
+      "evidence": "slot-2/late/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "verify",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/verify/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "interrupt",
+      "point": "reboot",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/reboot/events.jsonl"
+    },
+    {
+      "slot": 2,
+      "workflow": "provision",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-2/provision/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "control",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/control/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "early",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/early/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "prior",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/prior/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "layout",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/layout/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "mid",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/mid/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "partition",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-4/partition/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "post",
+      "status": "failed",
+      "reason": "Repeated root filesystem panics after interruption",
+      "evidence": "slot-4/post/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "late",
+      "status": "failed",
+      "reason": "Mismatch: banks",
+      "evidence": "slot-4/late/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "verify",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/verify/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "interrupt",
+      "point": "reboot",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/reboot/events.jsonl"
+    },
+    {
+      "slot": 4,
+      "workflow": "provision",
+      "point": "",
+      "status": "passed",
+      "reason": "",
+      "evidence": "slot-4/provision/events.jsonl"
+    }
+  ]
+}

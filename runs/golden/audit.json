@@ -1,0 +1,22 @@
+{
+  "total": 2093,
+  "manifest_sessions": 260,
+  "reference_sessions": 128,
+  "overlapping_sessions": 37,
+  "holdout_sessions": 91,
+  "counts": {
+    "valid_clean": 1421,
+    "valid_overlap": 594,
+    "invalid_overlap": 26,
+    "invalid_clean": 52
+  },
+  "gate": 0.9,
+  "sha256": {
+    "tolerances.yaml": "25642e4780d7142402b38044b2ef37a7b89b191b7aeaa458817308e5fda058f8",
+    "supported_configs.yaml": "bef4eade2c34b33795900f5bfb51d2f533cef14ef98e1cfd45a84775cf6c3d5d",
+    "golden_v1.csv": "5ee10f41d90f5ee249e855e2161028203736cdbcb9f172b9478f369ca1d94634",
+    "tuning_manifest_model_3.2.csv": "c24aabc18dd24d2a0263dd5fe37e9bc39863fe50b3b3b3896c88fa670e1ba2c7",
+    "predictions_model_3.1.csv": "d50923541afd3b730121812b679354dd23abd0730b1ee1c9ee75b6bc5f523f50",
+    "predictions_model_3.2.csv": "25a837c45e477e7366f81f002899545dc8a6f837243c46f3875a4595c5b8be6b"
+  }
+}

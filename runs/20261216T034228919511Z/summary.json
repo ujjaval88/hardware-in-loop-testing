@@ -1,0 +1,174 @@
+{
+  "mode": "control",
+  "slots": {
+    "1": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMA30334",
+          "hw_rev": "A",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-A1-225",
+          "uptime_s": 14.4,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 14.5,
+          "cam_radar_offset_us": 3.0,
+          "soc_temp_c": 52.0,
+          "free_mem_mb": 437,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.4.1",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    },
+    "2": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMB35063",
+          "hw_rev": "B",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-B2-851",
+          "uptime_s": 14.7,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 14.7,
+          "cam_radar_offset_us": 13.6,
+          "soc_temp_c": 53.1,
+          "free_mem_mb": 446,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.4.1",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    },
+    "3": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMB39792",
+          "hw_rev": "B",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-B3-735",
+          "uptime_s": 18.0,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 18.0,
+          "cam_radar_offset_us": 3.6,
+          "soc_temp_c": 50.5,
+          "free_mem_mb": 446,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.4.1",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    },
+    "4": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMC44521",
+          "hw_rev": "C",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-C4-469",
+          "uptime_s": 16.2,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 16.2,
+          "cam_radar_offset_us": 10.3,
+          "soc_temp_c": 54.6,
+          "free_mem_mb": 453,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.4.1",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    }
+  },
+  "status": "passed"
+}

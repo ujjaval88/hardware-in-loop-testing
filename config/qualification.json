@@ -1,0 +1,74 @@
+{
+  "device_backend": "simulator",
+  "simulator_bench_configuration": "config/simulator_bench.json",
+  "physical_bench_configuration": "config/physical_bench.json",
+  "kit_directory": "../rc7-kit",
+  "results_directory": "runs",
+  "baseline_release": {
+    "firmware_version": "2.3.9",
+    "model_version": "3.1"
+  },
+  "candidate_release": {
+    "firmware_version": "2.4.1",
+    "model_version": "3.2"
+  },
+  "timing_seconds": {
+    "http_request_timeout": 6,
+    "usb_dfu_detection_timeout": 15,
+    "usb_flash_timeout": 90,
+    "update_phase_timeout": 90,
+    "device_ready_timeout": 60,
+    "reboot_timeout": 150,
+    "default_poll_interval": 0.5,
+    "power_cut_duration": 0.5
+  },
+  "golden_dataset_analysis": {
+    "measurement_metrics": [
+      "ball_speed_mph",
+      "launch_angle_deg",
+      "spin_rpm",
+      "spin_axis_deg",
+      "carry_yd"
+    ],
+    "bootstrap_sample_count": 5000,
+    "bootstrap_random_seed": 42
+  },
+  "firmware_power_cut_points": {
+    "early": {
+      "update_phase": "writing",
+      "progress_percent": 10
+    },
+    "prior": {
+      "update_phase": "writing",
+      "progress_percent": 47
+    },
+    "layout": {
+      "update_phase": "writing",
+      "progress_percent": 52
+    },
+    "mid": {
+      "update_phase": "writing",
+      "progress_percent": 55
+    },
+    "partition": {
+      "update_phase": "writing",
+      "progress_percent": 57
+    },
+    "post": {
+      "update_phase": "writing",
+      "progress_percent": 59
+    },
+    "late": {
+      "update_phase": "writing",
+      "progress_percent": 95
+    },
+    "verify": {
+      "update_phase": "verifying",
+      "progress_percent": 100
+    },
+    "reboot": {
+      "update_phase": "rebooting",
+      "progress_percent": 100
+    }
+  }
+}

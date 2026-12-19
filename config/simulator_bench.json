@@ -1,0 +1,33 @@
+{
+  "host_address": "127.0.0.1",
+  "http_scheme": "http",
+  "enabled_device_slots": [
+    1,
+    2,
+    4
+  ],
+  "quarantined_device_slots": [
+    3
+  ],
+  "simulator_time_scale": 1,
+  "bench_api_port": 8000,
+  "serial_console_port_base": 5000,
+  "device_api_port_base": 8100,
+  "minimum_powered_on_current_amps": 0.05,
+  "boot_loop_panic_threshold": 4,
+  "max_bench_discovery_attempts": 20,
+  "max_cut_overshoot_percentage_points": 2,
+  "fast_poll_window_percentage_points": 5,
+  "wsl_distribution_name": "Ubuntu",
+  "timing_seconds": {
+    "journal_download_timeout": 10,
+    "serial_connection_timeout": 4,
+    "serial_read_timeout": 0.3,
+    "console_response_timeout": 3,
+    "device_ready_poll_interval": 0.35,
+    "dfu_poll_interval": 0.3,
+    "update_poll_interval": 0.12,
+    "fast_update_poll_interval": 0.025,
+    "power_restore_delay": 0.4
+  }
+}

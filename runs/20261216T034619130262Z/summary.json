@@ -1,0 +1,136 @@
+{
+  "mode": "provision",
+  "slots": {
+    "1": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMA30334",
+          "hw_rev": "A",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-A1-225",
+          "uptime_s": 16.0,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 16.0,
+          "cam_radar_offset_us": 3.5,
+          "soc_temp_c": 54.6,
+          "free_mem_mb": 449,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.3.9",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    },
+    "2": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMB35063",
+          "hw_rev": "B",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-B2-851",
+          "uptime_s": 18.8,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 18.9,
+          "cam_radar_offset_us": 6.3,
+          "soc_temp_c": 55.7,
+          "free_mem_mb": 418,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.3.9",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    },
+    "3": {
+      "status": "invalid",
+      "reason": "BootTimeout('REST readiness timeout with power and network enabled')"
+    },
+    "4": {
+      "status": "passed",
+      "state": {
+        "info": {
+          "serial": "SLMC44521",
+          "hw_rev": "C",
+          "fw_version": "2.3.9",
+          "build": "20260902.1",
+          "model_version": "3.1",
+          "boot_slot": "A",
+          "calibration_id": "cal-C4-469",
+          "uptime_s": 13.4,
+          "state": "ready",
+          "session_id": null
+        },
+        "diag": {
+          "uptime_s": 13.5,
+          "cam_radar_offset_us": 18.5,
+          "soc_temp_c": 50.0,
+          "free_mem_mb": 450,
+          "boot_env": {
+            "active": "A",
+            "upgrade_available": 0,
+            "bootcount": 0
+          },
+          "slots": {
+            "A": {
+              "version": "2.3.9",
+              "state": "valid"
+            },
+            "B": {
+              "version": "2.3.9",
+              "state": "valid"
+            }
+          },
+          "model": {
+            "loaded_version": "3.1",
+            "sha256": "0463db09e64361f18f4f27360137f05a27f6c425e0beb86efb5ab86abedba8c6"
+          }
+        }
+      }
+    }
+  },
+  "status": "invalid"
+}

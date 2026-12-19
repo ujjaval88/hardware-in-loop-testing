@@ -1,0 +1,1 @@
+# Python 3.10+. The simulator and offline tests use only the standard library.

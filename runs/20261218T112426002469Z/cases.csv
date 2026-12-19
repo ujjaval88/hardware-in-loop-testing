@@ -1,0 +1,34 @@
+slot,workflow,point,status,reason,evidence
+1,control,,passed,,slot-1/control/events.jsonl
+1,interrupt,early,passed,,slot-1/early/events.jsonl
+1,interrupt,prior,passed,,slot-1/prior/events.jsonl
+1,interrupt,layout,passed,,slot-1/layout/events.jsonl
+1,interrupt,mid,passed,,slot-1/mid/events.jsonl
+1,interrupt,partition,failed,Repeated root filesystem panics after interruption,slot-1/partition/events.jsonl
+1,interrupt,post,failed,Repeated root filesystem panics after interruption,slot-1/post/events.jsonl
+1,interrupt,late,failed,Mismatch: banks,slot-1/late/events.jsonl
+1,interrupt,verify,passed,,slot-1/verify/events.jsonl
+1,interrupt,reboot,passed,,slot-1/reboot/events.jsonl
+1,provision,,passed,,slot-1/provision/events.jsonl
+2,control,,passed,,slot-2/control/events.jsonl
+2,interrupt,early,passed,,slot-2/early/events.jsonl
+2,interrupt,prior,passed,,slot-2/prior/events.jsonl
+2,interrupt,layout,passed,,slot-2/layout/events.jsonl
+2,interrupt,mid,passed,,slot-2/mid/events.jsonl
+2,interrupt,partition,failed,Repeated root filesystem panics after interruption,slot-2/partition/events.jsonl
+2,interrupt,post,failed,Repeated root filesystem panics after interruption,slot-2/post/events.jsonl
+2,interrupt,late,failed,Mismatch: banks,slot-2/late/events.jsonl
+2,interrupt,verify,passed,,slot-2/verify/events.jsonl
+2,interrupt,reboot,passed,,slot-2/reboot/events.jsonl
+2,provision,,passed,,slot-2/provision/events.jsonl
+4,control,,passed,,slot-4/control/events.jsonl
+4,interrupt,early,passed,,slot-4/early/events.jsonl
+4,interrupt,prior,passed,,slot-4/prior/events.jsonl
+4,interrupt,layout,passed,,slot-4/layout/events.jsonl
+4,interrupt,mid,passed,,slot-4/mid/events.jsonl
+4,interrupt,partition,failed,Repeated root filesystem panics after interruption,slot-4/partition/events.jsonl
+4,interrupt,post,failed,Repeated root filesystem panics after interruption,slot-4/post/events.jsonl
+4,interrupt,late,failed,Mismatch: banks,slot-4/late/events.jsonl
+4,interrupt,verify,passed,,slot-4/verify/events.jsonl
+4,interrupt,reboot,passed,,slot-4/reboot/events.jsonl
+4,provision,,passed,,slot-4/provision/events.jsonl

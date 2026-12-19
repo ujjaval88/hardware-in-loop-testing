@@ -1,0 +1,10 @@
+{
+  "mode": "provision",
+  "slots": {
+    "3": {
+      "status": "invalid",
+      "reason": "Invalid(\"Insufficient outlet current: {'outlet': 3, 'state': 'on', 'current_a': 0.0}\")"
+    }
+  },
+  "status": "invalid"
+}

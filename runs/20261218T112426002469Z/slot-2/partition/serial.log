@@ -1,0 +1,180 @@
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+SIMLM ROM v1.2 (c) 2026 Rapsodo
+ROM: recovery strap asserted, entering USB download mode
+ROM: waiting for USB download on otg0 ...
+ROM: download started (262376 bytes)
+ROM: image 2.3.9 written to slots A and B, boot env reset
+ROM: download complete; release recovery strap and power-cycle to boot
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.702973] Booting Linux on physical CPU 0x0
+[    1.703131] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.864063] mmc0: new HS200 MMC card at address 0001
+[    4.864320] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    9.288384] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    9.288802] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[386]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[386]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[386]: calibration cal-B2-851 loaded
+simlm-app[386]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   16.993064] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.704543] Booting Linux on physical CPU 0x0
+[    1.704814] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.145342] mmc0: new HS200 MMC card at address 0001
+[    4.145492] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    7.563493] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    7.563647] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[417]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[417]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[417]: calibration cal-B2-851 loaded
+simlm-app[417]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   13.688013] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# simlm-update: installing 2.4.1 build 20261110.3 to slot B
+simlm-update: writing slot B: 10%
+simlm-update: writing slot B: 20%
+simlm-update: writing slot B: 30%
+simlm-update: writing slot B: 40%
+simlm-update: writing slot B: 50%
+simlm-update: applying new partition layout
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.703223] Booting Linux on physical CPU 0x0
+[    1.703546] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    5.335322] mmc0: new HS200 MMC card at address 0001
+[    5.335452] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    6.136810] EXT4-fs (mmcblk0p3): bad geometry: block count exceeds size of device
+[    6.137082] VFS: Cannot open root device "mmcblk0p3" or unknown-block(179,3): error -5
+[    6.137129] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3)
+[    6.137610] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3) ]---
+watchdog: hardware watchdog expired, resetting SoC
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.704385] Booting Linux on physical CPU 0x0
+[    1.704662] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    5.086807] mmc0: new HS200 MMC card at address 0001
+[    5.087207] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    5.888291] EXT4-fs (mmcblk0p3): bad geometry: block count exceeds size of device
+[    5.888451] VFS: Cannot open root device "mmcblk0p3" or unknown-block(179,3): error -5
+[    5.888468] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3)
+[    5.888478] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3) ]---
+watchdog: hardware watchdog expired, resetting SoC
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.703252] Booting Linux on physical CPU 0x0
+[    1.703578] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.378573] mmc0: new HS200 MMC card at address 0001
+[    4.378754] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    5.179474] EXT4-fs (mmcblk0p3): bad geometry: block count exceeds size of device
+[    5.179864] VFS: Cannot open root device "mmcblk0p3" or unknown-block(179,3): error -5
+[    5.179912] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3)
+[    5.179938] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3) ]---
+watchdog: hardware watchdog expired, resetting SoC
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.702686] Booting Linux on physical CPU 0x0
+[    1.702836] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    3.749360] mmc0: new HS200 MMC card at address 0001
+[    3.749641] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    4.550627] EXT4-fs (mmcblk0p3): bad geometry: block count exceeds size of device
+[    4.550760] VFS: Cannot open root device "mmcblk0p3" or unknown-block(179,3): error -5
+[    4.550776] Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3)
+[    4.550787] ---[ end Kernel panic - not syncing: VFS: Unable to mount root fs on unknown-block(179,3) ]---
+
+SIMLM ROM v1.2 (c) 2026 Rapsodo
+ROM: recovery strap asserted, entering USB download mode
+ROM: waiting for USB download on otg0 ...
+ROM: download started (262376 bytes)
+ROM: image 2.3.9 written to slots A and B, boot env reset
+ROM: download complete; release recovery strap and power-cycle to boot
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703238] Booting Linux on physical CPU 0x0
+[    1.703377] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.297343] mmc0: new HS200 MMC card at address 0001
+[    4.297578] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    7.930431] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    7.930740] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[373]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[373]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[373]: calibration cal-B2-851 loaded
+simlm-app[373]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   14.340656] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703547] Booting Linux on physical CPU 0x0
+[    1.703683] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    5.153089] mmc0: new HS200 MMC card at address 0001
+[    5.153323] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    9.982045] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    9.982228] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[320]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[320]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[320]: calibration cal-B2-851 loaded
+simlm-app[320]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   18.568962] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 

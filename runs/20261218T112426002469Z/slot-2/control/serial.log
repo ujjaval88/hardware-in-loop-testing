@@ -1,0 +1,163 @@
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703971] Booting Linux on physical CPU 0x0
+[    1.704067] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.506402] mmc0: new HS200 MMC card at address 0001
+[    4.506555] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    8.430162] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    8.430562] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[382]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[382]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[382]: calibration cal-B2-851 loaded
+simlm-app[382]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   15.366502] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+SIMLM ROM v1.2 (c) 2026 Rapsodo
+ROM: recovery strap asserted, entering USB download mode
+ROM: waiting for USB download on otg0 ...
+ROM: download started (262376 bytes)
+ROM: image 2.3.9 written to slots A and B, boot env reset
+ROM: download complete; release recovery strap and power-cycle to boot
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703542] Booting Linux on physical CPU 0x0
+[    1.703676] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.734713] mmc0: new HS200 MMC card at address 0001
+[    4.734847] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    8.976355] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    8.976529] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[330]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[330]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[330]: calibration cal-B2-851 loaded
+simlm-app[330]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   16.185313] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.706067] Booting Linux on physical CPU 0x0
+[    1.706364] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.543549] mmc0: new HS200 MMC card at address 0001
+[    4.543905] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    8.515099] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    8.515241] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[353]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[353]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[353]: calibration cal-B2-851 loaded
+simlm-app[353]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   16.530483] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# simlm-update: installing 2.4.1 build 20261110.3 to slot B
+simlm-update: writing slot B: 10%
+simlm-update: writing slot B: 20%
+simlm-update: writing slot B: 30%
+simlm-update: writing slot B: 40%
+simlm-update: writing slot B: 50%
+simlm-update: applying new partition layout
+simlm-update: writing slot B: 60%
+simlm-update: writing slot B: 70%
+simlm-update: writing slot B: 80%
+simlm-update: writing slot B: 90%
+simlm-update: writing slot B: 100%
+simlm-update: verifying slot B
+simlm-update: slot B verified; rebooting into 2.4.1
+reboot: firmware update complete
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.703582] Booting Linux on physical CPU 0x0
+[    1.703770] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    4.429236] mmc0: new HS200 MMC card at address 0001
+[    4.429513] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    8.244692] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    8.244972] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[303]: simlm-app 2.4.1 build 20261110.3 starting
+simlm-app[303]: loaded model 3.2 sha256:3ce4b7a4a0f8ac82
+simlm-app[303]: calibration cal-B2-851 loaded
+simlm-app[303]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   15.552436] wlan0: associated with bench-ap, ip 10.20.0.102
+active=B
+upgrade_available=0
+bootcount=0
+simlm:~# 
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=B upgrade_available=0 bootcount=0
+Booting slot B from mmcblk0p3 ...
+[    1.703370] Booting Linux on physical CPU 0x0
+[    1.703547] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    6.918675] mmc0: new HS200 MMC card at address 0001
+[    6.918829] EXT4-fs (mmcblk0p3): mounting ext4 file system
+[    6.918851] EXT4-fs (mmcblk0p3): recovering journal
+[   14.219442] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[   14.219598] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[402]: simlm-app 2.4.1 build 20261110.3 starting
+simlm-app[402]: loaded model 3.2 sha256:3ce4b7a4a0f8ac82
+simlm-app[402]: calibration cal-B2-851 loaded
+simlm-app[402]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   26.015810] wlan0: associated with bench-ap, ip 10.20.0.102
+active=B
+upgrade_available=0
+bootcount=0
+simlm:~# reboot: rollback to slot A (2.3.9)
+
+U-Boot SPL 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Trying to boot from MMC1
+U-Boot 2023.10-simlm (Sep 02 2026 - 11:20:41 +0800)
+Model: Rapsodo SIM-LM rev B
+bootenv: active=A upgrade_available=0 bootcount=0
+Booting slot A from mmcblk0p2 ...
+[    1.703690] Booting Linux on physical CPU 0x0
+[    1.704068] Linux version 6.1.57-simlm (builder@ci-simlm) (aarch64-linux-gnu-gcc 12.3) #1 SMP PREEMPT
+[    3.920307] mmc0: new HS200 MMC card at address 0001
+[    3.920447] EXT4-fs (mmcblk0p2): mounting ext4 file system
+[    7.023526] cam0: imx-sim 1456x1088 global-shutter sensor probed on i2c-2
+[    7.023875] radar0: rdr-sim 24GHz frontend probed, PLL locked
+simlm-app[390]: simlm-app 2.3.9 build 20260902.1 starting
+simlm-app[390]: loaded model 3.1 sha256:0463db09e64361f1
+simlm-app[390]: calibration cal-B2-851 loaded
+simlm-app[390]: ready
+
+simlm login: root (automatic login)
+simlm:~# [   14.457912] wlan0: associated with bench-ap, ip 10.20.0.102
+active=A
+upgrade_available=0
+bootcount=0
+simlm:~# 
